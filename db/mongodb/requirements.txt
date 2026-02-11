@@ -1,0 +1,7 @@
+uvicorn
+fastapi[standard]
+pydantic
+alembic
+sqlalchemy 
+motor
+
